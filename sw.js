@@ -1,5 +1,5 @@
 // Cartwise offline helper: keeps the app working without internet.
-const VERSION = 'cartwise-v2';
+const VERSION = 'cartwise-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
